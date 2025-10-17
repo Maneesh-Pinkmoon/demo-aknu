@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+.teal-css-gradient {
+    background: #00786F;
+    background: linear-gradient(135deg, rgba(0, 120, 111, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(255, 244, 148, 1) 100%);
+}
+
+/* Edited By Maneesh On 17-10-25 Removes Whitespace in the right Side*/
+html, body {
+  overflow-x: hidden;
+}
