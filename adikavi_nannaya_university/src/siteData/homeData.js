@@ -87,7 +87,9 @@ const menuItems = [
     icon: Info,
     href: "#",
     submenu: [
-      { label: "About AKNU", href: "/#about-aknu" },
+      { label: "Overview", href: "/#about-aknu" },
+      { label: "Act and Statutes or MoA", href: "" },
+      { label: "Institutional Development Plan", href: "" },
       { label: "Academic Council", href: "/#" },
       // { label: "Universities on", href: "#" },
       { label: "Executive Council", href: "/executive-council" },
@@ -179,6 +181,16 @@ const menuItems = [
       { label: "Education", href: "/Edudepartment" }, ///sub menu need to be added
       { label: "Pharmacy", href: "/EduPharmacy" }, ///sub menu need to be added
       // { label: "Research", href: "#" }, ///sub menu need to be added
+      { label: "Details of Academic Programs", href: "" },
+      { label: "Academic Calendar", href: "" },
+      { label: "Statutes/Ordinances pertaining to Academics/Examinations", href: "" },
+      { label: "Schools/Departments/ Centres", href: "" },
+      { label: "Department/School/Centre wise faculty/staff details with photographs", href: "" },
+      { label: "Department/School/Centre wise faculty/staff details with photographs", href: "" },
+      { label: "List of UGC-recognized ODL/Online programs", href: "" },
+      { label: "Internal Quality Assurance Cell (IQAC)", href: "" },
+      { label: "Library", href: "/facilities/library" },
+      { label: "Academic collaborations", href: ""},
     ],
   },
   {
@@ -199,7 +211,7 @@ const menuItems = [
     icon: Building2,
     href: "#",
     submenu: [
-      { label: "Central Library", href: "/facilities/library" },
+      // { label: "Central Library", href: "/facilities/library" },
       { label: "Boys Hostel", href: "/facilities/hostel/boys" },
       { label: "Girls Hostel", href: "/facilities/hostel/girls" },
       { label: "Sports Board", href: "/sportboard" },
@@ -343,7 +355,7 @@ const menuItems = [
   ],
 },
   {
-    label: "R&D",
+    label: "Research",
     icon: Microscope,
     href: "#",
     submenu: [
@@ -456,11 +468,11 @@ const whyChooseUs = [
       "safe and supportive campus environment for female students and staff, promoting their well-being and success.",
   },
 ];
-
+//Edited Glancedata By MM to 12k alumni, 1.8 activestdnts, associated clgs 392
 const glanceData = [
-  { value: "8K+", label: "Active students", color: "text-yellow-500" },
+  { value: "1.8K+", label: "Active students", color: "text-yellow-500" },
   {
-    value: "90K+",
+    value: "12K+",
     label: "Alumni across india",
     color: "text-green-600",
   },
@@ -471,7 +483,7 @@ const glanceData = [
     color: "text-blue-500",
   },
   { value: "800+", label: "Publications", color: "text-purple-600" },
-  { value: "300+", label: "Associated Colleges", color: "text-pink-500" },
+  { value: "392+", label: "Associated Colleges", color: "text-pink-500" },
   { value: "150+", label: "Research projects", color: "text-indigo-600" },
   { value: "45+", label: "Patents", color: "text-emerald-500" },
 ];

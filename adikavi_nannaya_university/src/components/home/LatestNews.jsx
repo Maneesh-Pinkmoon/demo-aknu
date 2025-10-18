@@ -627,12 +627,15 @@ export default function LatestNews() {
                     </div>
                   </div>
 
-                  <div className="w-full aspect-[4/3] rounded-xl overflow-hidden mb-2">
-                    <img
+                  <div className="w-full aspect-[4/3] rounded-xl overflow-hidden mb-2 cursor-pointer">
+                    {/* Added Anchor tag By MM*/}
+                    <a href={news.img} target="_blank">
+                      <img
                       src={news.img}
                       alt={news.title}
                       className="w-full h-full object-cover"
                     />
+                      </a>
                   </div>
                   <div className="text-base font-bold text-[#003736] mb-2 text-center">
                     {news.title}
